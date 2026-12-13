@@ -1,0 +1,12 @@
+{
+  "name": "solace-cleaning-portal",
+  "version": "2.0.0",
+  "private": true,
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "test": "node --test tests/portal.test.js",
+    "build": "node --check netlify/functions/portal.js"
+  }
+}

@@ -1,0 +1,28 @@
+[build]
+  publish = "public"
+  functions = "netlify/functions"
+  command = "node --check netlify/functions/portal.js"
+[build.environment]
+  NODE_VERSION = "22"
+[functions]
+  node_bundler = "esbuild"
+[[redirects]]
+  from = "/account"
+  to = "/.netlify/functions/portal"
+  status = 200
+  force = true
+[[redirects]]
+  from = "/account/*"
+  to = "/.netlify/functions/portal"
+  status = 200
+  force = true
+[[redirects]]
+  from = "/staff"
+  to = "/.netlify/functions/portal"
+  status = 200
+  force = true
+[[redirects]]
+  from = "/staff/*"
+  to = "/.netlify/functions/portal"
+  status = 200
+  force = true
